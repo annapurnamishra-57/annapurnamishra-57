@@ -25,7 +25,6 @@ I enjoy learning across different areas of computer science and experimenting wi
 - 🎓 B.Tech in Computer Science & Engineering
 - 💻 Exploring software development and problem-solving
 - 🤖 Learning Machine Learning and Data Science
-- 🎨 Interested in game development and creative technology
 - 🌱 Always learning, building and improving
 
 <br/>
